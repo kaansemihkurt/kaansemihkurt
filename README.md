@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://kaansemihkurt.vercel.app"><img src="https://img.shields.io/badge/-kaansemihkurt.vercel.app-6d28d9?style=for-the-badge&logo=vercel&logoColor=white" alt="kaansemihkurt.vercel.app"/></a>
-  <a href="https://www.linkedin.com/in/kaan-kurt-902a35439/"><img src="https://img.shields.io/badge/LinkedIn-Kaan%20Semih%20Kurt-6d28d9?style=for-the-badge&labelColor=14265a" alt="LinkedIn: Kaan Semih Kurt"/></a>
+  <a href="https://www.linkedin.com/in/kaan-kurt-902a35439/"><img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"/><img src="https://img.shields.io/badge/-Kaan%20Semih%20Kurt-6d28d9?style=for-the-badge" alt="Kaan Semih Kurt"/></a>
   <a href="https://kaansemihkurt.vercel.app/mail.html"><img src="https://img.shields.io/badge/-kaansemihkurtiletisim%40gmail.com-14265a?style=for-the-badge&logo=gmail&logoColor=c4b5fd" alt="kaansemihkurtiletisim@gmail.com"/></a>
   <a href="https://manisamyo.mcbu.edu.tr"><img src="https://img.shields.io/badge/Manisa%20Celal%20Bayar%20University-1e1b4b?style=for-the-badge&logo=academia&logoColor=c4b5fd" alt="Manisa Celal Bayar University"/></a>
   <img src="https://komarev.com/ghpvc/?username=kaansemihkurt&style=for-the-badge&color=6d28d9&labelColor=0b1430&label=PROFILE+VIEWS" alt="Profile views"/>
